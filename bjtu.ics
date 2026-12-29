@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//personal-reminders//BJTU Course Selection//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:北交大本科选课
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p3-close@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20261229T090000Z
+DTEND:20261229T090500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 第三阶段志愿截止
+DESCRIPTION:第 3 阶段，任选课、其他专业课程和本研互选课
+ 程。志愿不分先后。\n北京时间 17:00。日历以事件起点标
+ 注学校时间，显示时长不延长截止时间。\n教务入口 https
+ ://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:北交大 · 第三阶段志愿截止
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p4-open@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20261230T050000Z
+DTEND:20261230T050500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 第四阶段补退选开始
+DESCRIPTION:第 4 阶段，任选课、其他专业课程和本研互选课
+ 程，时间优先。\n北京时间 13:00。日历以事件起点标注学
+ 校时间，显示时长不延长截止时间。\n教务入口 https://mis
+ .bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:北交大 · 第四阶段补退选开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p4-close@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20261231T090000Z
+DTEND:20261231T090500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 第四阶段补退选截止
+DESCRIPTION:第 4 阶段结束。检查是否有漏选、误选或课表冲
+ 突。\n北京时间 17:00。日历以事件起点标注学校时间，显
+ 示时长不延长截止时间。\n教务入口 https://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:北交大 · 第四阶段补退选截止
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p7-open@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20270301T050000Z
+DTEND:20270301T050500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 开学补退选开始
+DESCRIPTION:第 7 阶段，本科生课程和本研互选课程。可补可
+ 退。\n北京时间 13:00。日历以事件起点标注学校时间，显
+ 示时长不延长截止时间。\n教务入口 https://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:北交大 · 开学补退选开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p7-close@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20270305T090000Z
+DTEND:20270305T090500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 退选截止
+DESCRIPTION:第 7 阶段结束。下一阶段只可补选。\n北京时间 
+ 17:00。日历以事件起点标注学校时间，显示时长不延长截
+ 止时间。\n教务入口 https://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:北交大 · 退选截止
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p8-open@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20270308T050000Z
+DTEND:20270308T050500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 仅补选阶段开始
+DESCRIPTION:第 8 阶段，不可退选。\n北京时间 13:00。日历以
+ 事件起点标注学校时间，显示时长不延长截止时间。\n教
+ 务入口 https://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:北交大 · 仅补选阶段开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bjtu-2027-spring-p8-close@personal-reminders.github.com
+DTSTAMP:20261229T060900Z
+SEQUENCE:0
+DTSTART:20270312T090000Z
+DTEND:20270312T090500Z
+TRANSP:TRANSPARENT
+SUMMARY:北交大 · 补选截止
+DESCRIPTION:第 8 阶段结束。对照培养方案确认学分和上课时
+ 间。\n北京时间 17:00。日历以事件起点标注学校时间，显
+ 示时长不延长截止时间。\n教务入口 https://mis.bjtu.edu.cn/
+URL:https://civil.bjtu.edu.cn/cms/item/24062.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:北交大 · 补选截止
+END:VALARM
+END:VEVENT
+END:VCALENDAR
